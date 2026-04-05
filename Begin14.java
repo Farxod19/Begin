@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+public class Begin14 {
+    public static void main(String[] args){
+        Scanner few = new Scanner(System.in);
+        System.out.print("L = ");
+        double L = few.nextDouble();
+
+        double pi = 3.14;
+        double R = L/(2*pi);
+        double S = pi*R*R;
+
+        System.out.println("R = " + R);
+        System.out.println("S = "  + S);
+
+    }
+}
